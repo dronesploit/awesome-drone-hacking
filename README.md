@@ -31,6 +31,7 @@
 - :bar_chart: [Hacking drones with dronesploit](https://www.blackhat.com/eu-19/arsenal/schedule/index.html#drone-hacking-with-dronesploit-18217)
 - :clipboard: [How to analyze the cyber threat from drones](https://www.rand.org/pubs/research_reports/RR2972.html)
 - :pushpin: [MalDrone - First ever backdoor malware for drones](https://thehackernews.com/2015/01/MalDrone-backdoor-drone-malware.html)
+- :pushpin: [MAVLink protocol explained: A guide for drone product teams](https://indeema.com/blog/mavlink-protocol)
 - :pushpin: [New drone laws in the USA (Updated in 2025)](https://www.thedroneu.com/blog/usa-drone-laws-regulations-by-state)
 - :pushpin: [Snoopy drone can hack your smartphones](https://thehackernews.com/2014/03/snoopy-drone-can-hack-your-smartphones.html)
 - :pushpin: [Top 10 des meilleurs mini drones](https://dronez.fr/top-10-mini-drones)

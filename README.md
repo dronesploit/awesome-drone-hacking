@@ -152,6 +152,7 @@
 - [Kaspersky Anti-Drone](https://antidrone.kaspersky.com/en) - The Kaspersky Antidrone detection and counteraction system lets you detect, classify, and even mitigate various types and classes of civilian UAVs, if such action is necessary and has been authorized.
 - [MAVProxy](https://github.com/ArduPilot/MAVProxy) - MAVLink proxy and command-line ground station, handy for intercepting and injecting MAVLink traffic.
 - [MESMER](https://www.epequip.com/wp-content/uploads/2019/05/Mesmer-Defence-compressed.pdf) - Counter drone solution.
+- [MurmurLRS](https://github.com/PotatoSpudowski/MurmurLRS) - Encrypted ExpressLRS fork with Ascon-128 packet encryption and keyed frequency hopping for RC and FPV links.
 - [Nodecopter Monitor](https://github.com/usefulthink/nodecopter-monitor) - Remote control for Parrot AR Drone via browser.
 - [OpenDroneID Linux Transmitter](https://github.com/opendroneid/transmitter-linux) - Example Open Drone ID transmitter for Linux, broadcasting Remote ID over Bluetooth and Wi-Fi.
 - [OpenDroneID Receiver](https://github.com/opendroneid/receiver-android) - Android application receiving and displaying Remote ID broadcasts (Bluetooth and Wi-Fi).

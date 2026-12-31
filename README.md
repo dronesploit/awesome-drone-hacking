@@ -149,6 +149,7 @@
 - [DroneSecurity](https://github.com/RUB-SysSec/DroneSecurity) - DJI DroneID receiver and decoder for SDRs, released with the NDSS 2023 paper.
 - [Dronesploit](https://github.com/dhondta/dronesploit) - Drone pentesting framework console.
 - [GPS-SDR-SIM](https://github.com/osqzss/gps-sdr-sim) - Software-defined GPS signal simulator, commonly used for GPS spoofing tests (archived).
+- [Hudhud](https://github.com/farsecpk/hudhud) - Read-only flight-log analyzer that looks for signs of GNSS spoofing and jamming, rogue or replayed MAVLink commands and Remote ID mismatches in PX4, ArduPilot and MAVLink logs.
 - [Kaspersky Anti-Drone](https://antidrone.kaspersky.com/en) - The Kaspersky Antidrone detection and counteraction system lets you detect, classify, and even mitigate various types and classes of civilian UAVs, if such action is necessary and has been authorized.
 - [MAVProxy](https://github.com/ArduPilot/MAVProxy) - MAVLink proxy and command-line ground station, handy for intercepting and injecting MAVLink traffic.
 - [MESMER](https://www.epequip.com/wp-content/uploads/2019/05/Mesmer-Defence-compressed.pdf) - Counter drone solution.
